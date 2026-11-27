@@ -1,4 +1,4 @@
-# Agent Red-Team
+# Tool-Using LLM Agent Red-Team Harness
 
 *An adversarial search algorithm that finds reproducible, multi-step security failures in guardrailed, tool-using LLM agents.*
 
